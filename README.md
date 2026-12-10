@@ -2,8 +2,7 @@
 
 An exploratory data analysis of 200,000 US retail order line items from January 2023 to December 2024, answering 8 business questions about revenue, profit, and customer behaviour.
 
-**Author:** Su Myat Zaw (GH1057080)
-**Course:** M504 — AI and Application
+**Author:** Su Myat Zaw
 
 ## What this project does
 
