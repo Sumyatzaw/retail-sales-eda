@@ -40,7 +40,9 @@ See Section 8 (Discussion and Conclusion) and Section 9 (Recommendations) in the
 
 ## How to view
 
-Open `retail-sales-eda.html` in a browser to read the full notebook with code, tables, and charts.
+👉 [View the notebook in your browser](https://htmlpreview.github.io/?https://github.com/Sumyatzaw/retail-sales-eda/blob/main/retail-sales-eda.html) — this renders the full notebook with code, tables, and charts.
+
+Note: if you click the file in the repo file list above, GitHub shows the HTML code, not the rendered page. Use the link above, or download the file and open it locally.
 
 The analysis uses Python and pandas (aggregation, resampling, pivoting, ranking, correlation, and categorical reindexing).
 
@@ -48,5 +50,5 @@ The analysis uses Python and pandas (aggregation, resampling, pivoting, ranking,
 
 | File | Description |
 | --- | --- |
-| `retail-sales-eda.html` | Full Jupyter notebook, exported as HTML |
-| `README.md` | This overview |
+| [retail-sales-eda.html](https://github.com/Sumyatzaw/retail-sales-eda/blob/main/retail-sales-eda.html) | Full Jupyter notebook, exported as HTML |
+| [README.md](https://github.com/Sumyatzaw/retail-sales-eda/blob/main/README.md) | This overview |
